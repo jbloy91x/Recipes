@@ -13,7 +13,7 @@ Recipes worth keeping.
 - [Lemon-Oregano Chicken with Roasted Vegetables](lemon-oregano-chicken.md) — Mediterranean meal prep for two.
 - [High Protein Stuffed Shells with Pesto](high-protein-stuffed-shells.md) — Erin Lives Whole. ~37g protein per serving, 8 servings.
 - [Chicken Burrito Bowls](chicken-burrito-bowls.md) — protein-forward lunch meal prep, 5 lunches.
-- [Lemon Rosemary Chicken with Forty Garlic Cloves](lemon-rosemary-chicken-forty-garlic-cloves.md) — Half Baked Harvest Every Day. Chicken and white beans with lemon, rosemary, and 30–40 garlic cloves; slow cooker or pressure cooker. Serves 4.
+- [Chicken Beans](chicken-beans.md) — Josh's name for Lemon Rosemary Chicken with Forty Garlic Cloves (Half Baked Harvest Every Day). Chicken and white beans with lemon, rosemary, and 30–40 garlic cloves, optional bacon; slow cooker or pressure cooker. Serves 4.
 
 ## Sides
 
