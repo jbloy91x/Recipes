@@ -2,7 +2,7 @@
 
 Josh's name for Lemon Rosemary Chicken with Forty Garlic Cloves.
 
-From *Half Baked Harvest Every Day*, p. 82 — photographed by Josh, Dec 2026. Prep 15 minutes, serves 4. Slow cooker or pressure cooker; the garlic mellows in the sauce rather than overpowering it. Good with mashed potatoes, steamed rice, or bread for the sauce.
+Photographed by Josh, Dec 2026. Prep 15 minutes, serves 4. Slow cooker or pressure cooker; the garlic mellows in the sauce rather than overpowering it. Good with mashed potatoes, steamed rice, or bread for the sauce.
 
 ## Ingredients
 
