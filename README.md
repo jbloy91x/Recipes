@@ -14,6 +14,7 @@ Recipes worth keeping.
 - [High Protein Stuffed Shells with Pesto](high-protein-stuffed-shells.md) — Erin Lives Whole. ~37g protein per serving, 8 servings.
 - [Chicken Burrito Bowls](chicken-burrito-bowls.md) — protein-forward lunch meal prep, 5 lunches.
 - [Chicken Beans](chicken-beans.md) — Josh's name for Lemon Rosemary Chicken with Forty Garlic Cloves. Chicken and white beans with lemon, rosemary, and 30–40 garlic cloves, optional bacon; slow cooker or pressure cooker. Serves 4.
+- [Greek Chicken Bowls](greek-chicken-bowls.md) — yogurt-lemon marinated thighs over rice with cucumber, tomato, feta, and yogurt sauce; doubles into lunches.
 - [Homestyle Chicken Noodle Soup](homestyle-chicken-noodle-soup.md) — shredded chicken, vegetables, herbs, sherry, and egg noodles. Stovetop, crockpot, or Instant Pot. Serves 6.
 
 ## Sides
